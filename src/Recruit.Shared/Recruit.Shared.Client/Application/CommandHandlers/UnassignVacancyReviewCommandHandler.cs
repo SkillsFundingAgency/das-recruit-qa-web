@@ -1,11 +1,10 @@
-﻿using System.Threading;
-using System.Threading.Tasks;
+﻿using MediatR;
+using Microsoft.Extensions.Logging;
 using Recruit.Vacancies.Client.Application.Commands;
 using Recruit.Vacancies.Client.Domain.Entities;
 using Recruit.Vacancies.Client.Domain.Repositories;
-using Recruit.Vacancies.Client.Infrastructure.VacancyReview;
-using MediatR;
-using Microsoft.Extensions.Logging;
+using System.Threading;
+using System.Threading.Tasks;
 
 namespace Recruit.Vacancies.Client.Application.CommandHandlers;
 
@@ -23,7 +22,7 @@ public class UnassignVacancyReviewCommandHandler(
 
         if (!review.CanUnassign)
         {
-            logger.LogWarning($"Unable to unassign {review.ReviewedByUser.Name} from review {message.ReviewId}, it may already be unassigned.");
+            logger.LogWarning("Unable to unassign {Name} from review {MessageReviewId}, it may already be unassigned.", review.ReviewedByUser.Name, message.ReviewId);
             return Unit.Value;
         }
 

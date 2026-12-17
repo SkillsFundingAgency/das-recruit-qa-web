@@ -81,67 +81,88 @@ public class ReviewMapper(
     private static List<FieldIdentifierViewModel> GetFieldIndicators()
     {
         
-        return new List<FieldIdentifierViewModel>
-        {
+        return
+        [
             //These need to be in display order
-            new FieldIdentifierViewModel { FieldIdentifier = FieldIdentifiers.Title, Text = "Title" },
-            new FieldIdentifierViewModel { FieldIdentifier = FieldIdentifiers.ShortDescription, Text = "Brief overview" },
-            new FieldIdentifierViewModel { FieldIdentifier = FieldIdentifiers.ClosingDate, Text = "Closing date" },
-            new FieldIdentifierViewModel { FieldIdentifier = FieldIdentifiers.WorkingWeek, Text = "Working week" },
-            new FieldIdentifierViewModel { FieldIdentifier = FieldIdentifiers.Wage, Text = "Annual wage" },
-            new FieldIdentifierViewModel { FieldIdentifier = FieldIdentifiers.CompanyBenefitsInformation, Text = "Company Benefits" },
+            new FieldIdentifierViewModel {FieldIdentifier = FieldIdentifiers.Title, Text = "Title"},
+            new FieldIdentifierViewModel {FieldIdentifier = FieldIdentifiers.ShortDescription, Text = "Brief overview"},
+            new FieldIdentifierViewModel {FieldIdentifier = FieldIdentifiers.ClosingDate, Text = "Closing date"},
+            new FieldIdentifierViewModel {FieldIdentifier = FieldIdentifiers.WorkingWeek, Text = "Working week"},
+            new FieldIdentifierViewModel {FieldIdentifier = FieldIdentifiers.Wage, Text = "Annual wage"},
             new FieldIdentifierViewModel
-                { FieldIdentifier = FieldIdentifiers.ExpectedDuration, Text = "Expected duration" },
+                {FieldIdentifier = FieldIdentifiers.CompanyBenefitsInformation, Text = "Company Benefits"},
             new FieldIdentifierViewModel
-                { FieldIdentifier = FieldIdentifiers.PossibleStartDate, Text = "Possible start" },
+                {FieldIdentifier = FieldIdentifiers.ExpectedDuration, Text = "Expected duration"},
+
             new FieldIdentifierViewModel
-                { FieldIdentifier = FieldIdentifiers.TrainingLevel, Text = "Apprenticeship level" },
-            new FieldIdentifierViewModel { FieldIdentifier = FieldIdentifiers.NumberOfPositions, Text = "Positions" },
+                {FieldIdentifier = FieldIdentifiers.PossibleStartDate, Text = "Possible start"},
+
             new FieldIdentifierViewModel
-                { FieldIdentifier = FieldIdentifiers.VacancyDescription, Text = "What will the apprentice be doing?" },
+                {FieldIdentifier = FieldIdentifiers.TrainingLevel, Text = "Apprenticeship level"},
+
+            new FieldIdentifierViewModel {FieldIdentifier = FieldIdentifiers.NumberOfPositions, Text = "Positions"},
+            new FieldIdentifierViewModel
+            {
+                FieldIdentifier = FieldIdentifiers.VacancyDescription,
+                Text = "What will the apprentice do on a normal working day?"
+            },
+
             new FieldIdentifierViewModel
             {
                 FieldIdentifier = FieldIdentifiers.TrainingDescription,
-                Text = "What training will the apprentice take and what qualification will the apprentice get at the end?"
+                Text =
+                    "What training will the apprentice take and what qualification will the apprentice get at the end?"
             },
+
             new FieldIdentifierViewModel
             {
                 FieldIdentifier = FieldIdentifiers.AdditionalTrainingDescription,
                 Text = "Additional training information (optional)"
             },
+
             new FieldIdentifierViewModel
             {
                 FieldIdentifier = FieldIdentifiers.OutcomeDescription,
                 Text = "What is the expected career progression after this apprenticeship?"
             },
-            new FieldIdentifierViewModel { FieldIdentifier = FieldIdentifiers.Skills, Text = "Skills" },
-            new FieldIdentifierViewModel { FieldIdentifier = FieldIdentifiers.Qualifications, Text = "Qualifications" },
+
+            new FieldIdentifierViewModel {FieldIdentifier = FieldIdentifiers.Skills, Text = "Skills"},
+            new FieldIdentifierViewModel {FieldIdentifier = FieldIdentifiers.Qualifications, Text = "Qualifications"},
             new FieldIdentifierViewModel
-                { FieldIdentifier = FieldIdentifiers.ThingsToConsider, Text = "Things to consider" },
+                {FieldIdentifier = FieldIdentifiers.ThingsToConsider, Text = "Things to consider"},
+
             new FieldIdentifierViewModel
-                { FieldIdentifier = FieldIdentifiers.EmployerDescription, Text = "Employer description" },
-            new FieldIdentifierViewModel { FieldIdentifier = FieldIdentifiers.EmployerName, Text = "Employer name" },
+                {FieldIdentifier = FieldIdentifiers.EmployerDescription, Text = "Employer description"},
+
+            new FieldIdentifierViewModel {FieldIdentifier = FieldIdentifiers.EmployerName, Text = "Employer name"},
             new FieldIdentifierViewModel
-                { FieldIdentifier = FieldIdentifiers.DisabilityConfident, Text = "Disability confident" },
+                {FieldIdentifier = FieldIdentifiers.DisabilityConfident, Text = "Disability confident"},
+
             new FieldIdentifierViewModel
-                { FieldIdentifier = FieldIdentifiers.EmployerWebsiteUrl, Text = "Employer website" },
-            new FieldIdentifierViewModel { FieldIdentifier = FieldIdentifiers.EmployerContact, Text = "Contact details" },
+                {FieldIdentifier = FieldIdentifiers.EmployerWebsiteUrl, Text = "Employer website"},
+
+            new FieldIdentifierViewModel {FieldIdentifier = FieldIdentifiers.EmployerContact, Text = "Contact details"},
             new FieldIdentifierViewModel
-                { FieldIdentifier = FieldIdentifiers.EmployerAddress, Text = "Employer address" },
-            new FieldIdentifierViewModel { FieldIdentifier = FieldIdentifiers.Provider, Text = "Training provider" },
-            new FieldIdentifierViewModel { FieldIdentifier = FieldIdentifiers.ProviderContact, Text = "Contact details" },
-            new FieldIdentifierViewModel { FieldIdentifier = FieldIdentifiers.Training, Text = "Training" },
+                {FieldIdentifier = FieldIdentifiers.EmployerAddress, Text = "Employer address"},
+
+            new FieldIdentifierViewModel {FieldIdentifier = FieldIdentifiers.Provider, Text = "Training provider"},
+            new FieldIdentifierViewModel {FieldIdentifier = FieldIdentifiers.ProviderContact, Text = "Contact details"},
+            new FieldIdentifierViewModel {FieldIdentifier = FieldIdentifiers.Training, Text = "Training"},
             new FieldIdentifierViewModel
-                { FieldIdentifier = FieldIdentifiers.ApplicationMethod, Text = "Application method" },
+                {FieldIdentifier = FieldIdentifiers.ApplicationMethod, Text = "Application method"},
+
             new FieldIdentifierViewModel
-                { FieldIdentifier = FieldIdentifiers.ApplicationUrl, Text = "Apply now web address" },
+                {FieldIdentifier = FieldIdentifiers.ApplicationUrl, Text = "Apply now web address"},
+
             new FieldIdentifierViewModel
-                { FieldIdentifier = FieldIdentifiers.ApplicationInstructions, Text = "Application process" },
+                {FieldIdentifier = FieldIdentifiers.ApplicationInstructions, Text = "Application process"},
+
             new FieldIdentifierViewModel
-                { FieldIdentifier = FieldIdentifiers.AdditionalQuestion1, Text = "Additional Question 1" },
+                {FieldIdentifier = FieldIdentifiers.AdditionalQuestion1, Text = "Additional Question 1"},
+
             new FieldIdentifierViewModel
-                { FieldIdentifier = FieldIdentifiers.AdditionalQuestion2, Text = "Additional Question 2" }
-        };
+                {FieldIdentifier = FieldIdentifiers.AdditionalQuestion2, Text = "Additional Question 2"}
+        ];
     }
 
     public async Task<ReviewViewModel> Map(VacancyReview review)
@@ -176,8 +197,10 @@ public class ReviewMapper(
         var currentVacancyResult = currentVacancy.Result;
         var historiesVm = GetReviewHistoriesViewModel(reviewHistoryTask.Result);
 
-        var vm = new ReviewViewModel();
-        vm.Review = reviewSummaryTask.Result;
+        var vm = new ReviewViewModel
+        {
+            Review = reviewSummaryTask.Result
+        };
         try
         {
             vm.ApprenticeshipType = vacancy.ApprenticeshipType ?? ApprenticeshipTypes.Standard;
@@ -292,7 +315,7 @@ public class ReviewMapper(
         return vm;
     }
 
-    private string GetPageTitle(ReviewHistoriesViewModel historiesVm, Guid reviewId, ManualQaOutcome? reviewManualOutcome,Vacancy vacancy)
+    private static string GetPageTitle(ReviewHistoriesViewModel historiesVm, Guid reviewId, ManualQaOutcome? reviewManualOutcome,Vacancy vacancy)
     {
         var outcome = reviewManualOutcome.GetValueOrDefault().ToString().ToLower();
         bool hasReviews = historiesVm.Items.First().ReviewId == reviewId;
@@ -340,7 +363,7 @@ public class ReviewMapper(
         return vm;
     }
 
-    public List<ManualQaFieldIndicator> GetManualQaFieldIndicators(ReviewEditModel m)
+    public static List<ManualQaFieldIndicator> GetManualQaFieldIndicators(ReviewEditModel m)
     {
         return GetFieldIndicators().Select(f => new ManualQaFieldIndicator
         {

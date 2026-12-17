@@ -24,7 +24,7 @@ public class ReviewOrchestrator(IQaVacancyClient vacancyClient, ReviewMapper map
 
         var vacancy = await vacancyClient.GetVacancyAsync(review.VacancyReference);
                 
-        var manualQaFieldIndicators = mapper.GetManualQaFieldIndicators(m);
+        var manualQaFieldIndicators = ReviewMapper.GetManualQaFieldIndicators(m);
         var selectedAutomatedQaRuleOutcomeIds = m.SelectedAutomatedQaResults.Select(Guid.Parse).ToList();
 
         if (m.IsRefer)
@@ -144,7 +144,7 @@ public class ReviewOrchestrator(IQaVacancyClient vacancyClient, ReviewMapper map
             throw new UnassignedVacancyReviewException($"You have been unassigned from {review.VacancyReference}");
     }
 
-    public async Task<Guid?> AssignNextVacancyReviewAsync(VacancyUser user)
+    private async Task<Guid?> AssignNextVacancyReviewAsync(VacancyUser user)
     {
         await vacancyClient.AssignNextVacancyReviewAsync(user);
 
@@ -174,7 +174,7 @@ public class ReviewOrchestrator(IQaVacancyClient vacancyClient, ReviewMapper map
         return vacancyClient.UnassignVacancyReviewAsync(reviewId);
     }
 
-    private List<ManualQaFieldEditIndicator> PopulateManualQaFieldEditIndicators(VacancyReview review,
+    private static List<ManualQaFieldEditIndicator> PopulateManualQaFieldEditIndicators(VacancyReview review,
         ReviewEditModel m, VacancyQaFieldUpdate vacancy)
     {
         var manualQaFieldEditIndicator = new List<ManualQaFieldEditIndicator>();

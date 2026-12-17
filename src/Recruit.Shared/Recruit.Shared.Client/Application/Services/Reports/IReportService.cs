@@ -1,8 +1,6 @@
-﻿using System;
+﻿using Recruit.Vacancies.Client.Domain.Entities;
 using System.Collections.Generic;
 using System.IO;
-using System.Threading.Tasks;
-using Recruit.Vacancies.Client.Domain.Entities;
 
 namespace Recruit.Vacancies.Client.Application.Services.Reports;
 
